@@ -29,3 +29,5 @@ turns and the zombies catch us. Also we will lose if we had not ammo and
 zombie catch us.
 
 #Map
+
+![](file:///C:/Users/Usuario/Desktop/IMG_8302.JPG)
